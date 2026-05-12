@@ -1,27 +1,43 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Travel Recommendation</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel Explorer</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <nav>
-  <h2>Travel Explorer</h2>
+  <div class="logo">✈ Travel Explorer</div>
   <ul>
-    <li><a href="index.html">Home</a></li>
+    <li><a href="index.html" class="active">Home</a></li>
     <li><a href="about.html">About</a></li>
     <li><a href="contact.html">Contact</a></li>
   </ul>
 </nav>
 
 <section class="hero">
-  <h1>Find Your Next Destination</h1>
-  <input type="text" id="searchBox" placeholder="Search beaches, temples, countries...">
-  <button onclick="searchPlaces()">Search</button>
+  <h1>Discover Your Next Adventure</h1>
+  <p class="hero-sub">Search beaches, temples, or countries to find your perfect destination</p>
+  <div class="search-bar">
+    <input type="text" id="searchBox" placeholder="Try: beach, temple, Japan...">
+    <button onclick="searchPlaces()">Search</button>
+    <button class="clear-btn" onclick="clearResults()">Clear</button>
+  </div>
 </section>
 
-<section id="results"></section>
+<section id="results" class="results-section"></section>
+
+<section class="intro">
+  <h2>Welcome to Travel Explorer</h2>
+  <p>Travel Explorer is your go-to platform for discovering breathtaking destinations around the world. Whether you're dreaming of white-sand beaches, ancient temples, or vibrant cities, we help you find the perfect place for your next journey.</p>
+  <div class="features">
+    <div class="feature-card">🏖️<h3>Beaches</h3><p>Crystal-clear waters and golden sands</p></div>
+    <div class="feature-card">🛕<h3>Temples</h3><p>Ancient wonders and spiritual landmarks</p></div>
+    <div class="feature-card">🌍<h3>Countries</h3><p>Explore cultures across the globe</p></div>
+  </div>
+</section>
 
 <script src="script.js"></script>
 </body>
